@@ -1,0 +1,14 @@
+<g xmlns="http://www.w3.org/2000/svg">
+    <path id="Head" stroke="#272339" stroke-width="4" stroke-linejoin="round" fill="#fffbf7"
+      d="M125 30 C180 30 223 70 222 130 C221 184 183 226 122 226 C78 226 53 205 50 184 C49 165 36 154 36 128 C36 73 72 30 125 30Z"/>
+    <g id="Uniform" stroke="#0e1226" stroke-width="4.8" stroke-linejoin="round">
+      <path fill="#293146" d="M61 362 L63 298 Q65 273 97 269 L130 269 Q163 271 168 296 L176 361 Q118 399 61 362Z"/>
+      <path fill="#d8e8fa" d="M85 270 L99 258 H129 L146 275 L115 360Z"/>
+      <path fill="#f7d4c7" d="M100 240 V264 L114 277 L128 264 V240Z"/>
+      <path fill="#de365c" d="M103 283 L110 297 L104 335 L115 357 L126 336 L119 297 L126 282 L114 277Z"/>
+      <path fill="#fafcff" d="M98 258 L114 277 L98 292 L84 270Z M130 258 L114 277 L132 292 L145 270Z"/>
+      <path fill="#444e69" d="M85 268 L115 362 L74 305 L86 298 L70 291Z M144 268 L115 362 L157 306 L145 298 L161 291Z"/>
+      <path fill="none" d="M80 332 L78 370 M152 332 L155 371"/>
+      <circle cx="116" cy="368" r="4.5" stroke-width="2.5" fill="#a2b5ce"/>
+    </g>
+</g>

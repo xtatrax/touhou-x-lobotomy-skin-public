@@ -1,0 +1,21 @@
+幻想郷職員名鑑　｜　クレジット
+
+本作は東方Projectの非公式二次創作で、Lobotomy Corporation の職員向けに個人で制作した無償の外見パーツ集です。両作品の公式・公認・提携企画ではありません。
+
+原作
+・東方Project　ZUN／上海アリス幻樂団
+  https://touhou-project.news/guideline/
+・Lobotomy Corporation　Project Moon
+  https://steamcommunity.com/app/568220/discussions/0/2828702373002050715/
+  https://store.steampowered.com/news/posts/?appids=568220&enddate=1524302807&feed=steam_community_announcements
+
+デザインの参考
+・えと氏のMMDモデル　チルノ、ミスティア・ローレライ
+  https://bowlroll.net/file/5513
+  https://bowlroll.net/file/12031
+
+制作について
+髪・顔パーツは本作用に描いた図形と描画コードから作成しました。デザインとコードの制作には生成AIの支援を受けています。
+ゲームの公式画像・プログラム、MMDモデル・テクスチャ、参考画像、BaseMod本体は含みません。
+
+原作と参考作品の権利はそれぞれの権利者に帰属します。本作の提供により、原作や第三者の著作物の利用を許諾するものではありません。

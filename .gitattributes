@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.zip binary
+/index.html -diff linguist-generated=true
+/preview.svg -diff linguist-generated=true

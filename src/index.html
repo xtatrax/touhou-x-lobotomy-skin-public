@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>幻想郷職員名鑑｜東方Project 二次創作・Lobotomy Corporation 用スキン</title>
+  <style>
+@@CSS@@
+  </style>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+@@FIGURE@@
+  <path id="petal" d="M0-2Q-14-11-6-23L0-19 6-23Q14-11 0-2"/>
+  <symbol id="crest" viewBox="-32 -32 64 64">
+   <circle r="31" fill="#af3941"/><circle r="27" fill="none" stroke="#f2d2a5"/>
+   <g fill="#fff5dc">
+    <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/>
+    <use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+   </g>
+   <path fill="none" stroke="#be4850" stroke-width="1.25" d="M0-13V0L12-4M8 11 0 0-8 11M-12-4 0 0"/>
+   <circle r="3.7" fill="#f2c787"/>
+  </symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="box" viewBox="0 0 24 24"><path d="m3 7 9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5V13"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path stroke-width="3" d="m5 12 5 5L20 7"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 5Q7 2 2 4V20Q7 18 12 21Q17 18 22 20V4Q17 2 12 5V21"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+  <symbol id="night" viewBox="0 0 24 24"><path d="M21 14A9.3 9.3 0 0 1 10 3a9 9 0 1 0 11 11Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></symbol>
+ </defs>
+</svg>
+<header class="mast"><div class="wrap bar">
+ <div class="brand"><svg aria-hidden="true"><use href="#crest"/></svg>
+  <div><h1>幻想郷職員名鑑</h1><p><span>Lobotomy Corporation 用　</span>東方Projectの非公式二次創作</p></div>
+ </div>
+ <nav aria-label="スキンのご案内">
+  <button class="action" data-info="install"><svg class="icon"><use href="#book"/></svg>導入方法</button>
+  <button class="action" data-info="credits"><svg class="icon"><use href="#info"/></svg>クレジット</button>
+ </nav>
+</div></header>
+<main class="wrap">
+ <section class="viewer" aria-label="職員のプレビュー">
+  <div id="stage">
+   <div class="frame"></div>
+   <div id="hero" role="img"></div>
+   <div id="layout" role="group" aria-label="表示範囲">
+    <button value="floor" aria-pressed="true">上半身</button>
+    <button value="editor" aria-pressed="false">顔</button>
+   </div>
+   <button id="light" class="glass" aria-pressed="false" aria-label="明るい背景" title="背景を切り替え"><svg class="icon"><use href="#sun"/></svg></button>
+   <button id="prev" aria-label="前の職員" title="前の職員（←）" class="glass arrow"><svg class="icon"><use href="#arrow"/></svg></button>
+   <button id="next" aria-label="次の職員" title="次の職員（→）" class="glass arrow"><svg class="icon"><use href="#arrow"/></svg></button>
+  </div>
+  <div class="panel">
+   <div class="detail">
+    <div class="identity"><h2 id="name" aria-live="polite"></h2></div>
+    <label class="switch" id="accessory"><span id="item"></span><input id="decor" type="checkbox" role="switch" checked><span class="rail"></span></label>
+    <button id="only" class="action" title="表示中の職員の基本10パーツをZIPで保存"><svg class="icon"><use href="#download"/></svg>この子だけ保存</button>
+   </div>
+   <div id="states" role="group" aria-label="表情を選択"></div>
+  </div>
+ </section>
+ <section class="directory" aria-labelledby="indexTitle">
+  <div class="listhead">
+   <h2 id="indexTitle">職員一覧</h2><span id="count"></span>
+   <button id="extra" aria-pressed="false" title="追加の11人だけを表示">追加11人</button>
+   <label class="search"><svg class="icon"><use href="#search"/></svg><input id="query" aria-label="職員名で検索" type="search" placeholder="名前で検索" autocomplete="off"></label>
+  </div>
+  <div id="roster"></div>
+  <p id="empty" hidden>一致する職員がいません。<button id="clear">検索をクリア</button></p>
+ </section>
+</main>
+<footer class="wrap">
+ <span>東方Projectの非公式二次創作・無償</span>
+ <span>髪色は白（RGB 各255）</span>
+ <span class="keys"><kbd>←</kbd><kbd>→</kbd> 職員を切り替え</span>
+</footer>
+<section class="savebar" aria-label="スキンのダウンロード">
+ <div class="wrap">
+  <div class="picktools">
+   <svg class="icon"><use href="#box"/></svg>
+   <strong id="selection" aria-live="polite"></strong>
+   <button id="all">全選択</button>
+   <button id="none">全解除</button>
+  </div>
+  <div class="output">
+   <select id="format" aria-label="導入形式">
+    <option value="CustomData">CustomData 版</option>
+    <option value="BaseMod">BaseMod 版</option>
+    <option value="ZZ-BaseMod">BaseMod 版（ZZ）</option>
+   </select>
+   <button id="saveZip" class="action primary" disabled><svg class="icon"><use href="#download"/></svg>ZIPを保存</button>
+  </div>
+ </div>
+</section>
+<template id="picture">
+ <svg aria-hidden="true">
+  <image width="256" height="512"/><use href="#Uniform"/><use href="#Head"/>
+  <image width="256" height="128"/><image width="256" height="128"/>
+  <image width="128" height="128"/><image width="256" height="256"/>
+ </svg>
+</template>
+<template id="pick">
+ <label class="pick"><input type="checkbox"><svg class="icon"><use href="#check"/></svg></label>
+</template>
+<dialog id="infoDialog" aria-labelledby="infoTitle">
+ <form method="dialog">
+  <h2 id="infoTitle" tabindex="-1" autofocus></h2>
+  <div id="details" tabindex="0"></div>
+  <div class="actions"><button class="action">閉じる</button></div>
+ </form>
+</dialog>
+<dialog id="confirm" aria-labelledby="confirmTitle">
+ <form method="dialog">
+  <h2 id="confirmTitle" tabindex="-1" autofocus>保存するスキン</h2>
+  <p id="fileInfo"></p>
+  <ul id="included"></ul>
+  <label id="zipAccessory" class="switch"><input id="zipDecor" type="checkbox" role="switch"><span class="rail"></span>羽・尾などの飾りを含める</label>
+  <p class="note">表情の選択にかかわらず、髪2枚・目3枚・眉3枚・口2枚の計10枚が1人分です。見本の輪郭と制服は含みません。</p>
+  <p id="zipError" role="alert"></p>
+  <div class="actions">
+   <button class="action">キャンセル</button>
+   <button id="downloadZip" type="button" class="action primary"><svg class="icon"><use href="#download"/></svg>ダウンロード</button>
+  </div>
+ </form>
+</dialog>
+<noscript>プレビューとスキンの保存にはJavaScriptを有効にしてください。</noscript>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+"use strict";
+@@ZIP@@
+@@APP@@
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="1842" viewBox="0 0 1800 1842">
+  <defs>
+    <style>
+      text { font-family: "Noto Sans CJK JP", sans-serif; fill: #242642; }
+      .title, .name { font-family: "Noto Serif CJK JP", serif; font-weight: bold; }
+      .title { font-size: 40px; fill: #fff7e3; letter-spacing: 3px; }
+      .name { text-anchor: middle; }
+      .caption { fill: #f5e9ce; font-size: 18px; }
+    </style>
+    <linearGradient id="ink" x2="1" y2=".18">
+      <stop stop-color="#191d36"/><stop offset=".65" stop-color="#293054"/><stop offset="1" stop-color="#31375a"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#fffcf4"/><stop offset="1" stop-color="#f7f1e6"/>
+    </linearGradient>
+    <linearGradient id="moon" x2=".15" y2="1">
+      <stop stop-color="#f4e4d0"/><stop offset=".9" stop-color="#fcf5ec"/>
+    </linearGradient>
+    <!-- Overlapping fans cut from three courses of seigaiha. -->
+    <path id="fan" fill="none" stroke="#e2bf86" stroke-width="1.1"
+      d="M-32 0 A32 32 0 0 1 32 0 M-26 0 A26 26 0 0 1 26 0 M-20 0 A20 20 0 0 1 20 0 M-14 0 A14 14 0 0 1 14 0 M-8 0 A8 8 0 0 1 8 0"/>
+    <clipPath id="fanTip"><path d="M-34 -36H34V-16H32A32 32 0 0 0 0 16A32 32 0 0 0 -32 -16H-34Z"/></clipPath>
+    <g id="crest"><use xlink:href="#fan" clip-path="url(#fanTip)"/></g>
+    <pattern id="waves" width="64" height="32" patternUnits="userSpaceOnUse">
+      <use xlink:href="#crest" x="32" y="32"/>
+      <use xlink:href="#crest" x="0" y="16"/><use xlink:href="#crest" x="64" y="16"/>
+      <use xlink:href="#crest" x="0" y="48"/><use xlink:href="#crest" x="64" y="48"/>
+    </pattern>
+    <g id="petal">
+      <path fill="#fff6de" d="M0 -4 Q-14 -13 -6 -22 L0 -19 L6 -22 Q14 -13 0 -4Z"/>
+      <path fill="#c34548" d="M0 -16L1 -6H-1Z"/>
+    </g>
+    <g id="seal">
+      <circle r="33" fill="#b73442" stroke="#dabc86" stroke-width="1.5"/>
+      <circle r="29" stroke="#ecd59d" fill="none"/>
+      <use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(72)"/>
+      <use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/>
+      <use xlink:href="#petal" transform="rotate(288)"/><circle r="3.5" fill="#f5d08b"/>
+    </g>
+    <path id="lozenge" d="M0 -6L5 0L0 6L-5 0Z" fill="#ba5450"/>
+    <!-- The lower arc trims long back hair only on the compact index page. -->
+    <clipPath id="bust"><path d="M-139 -21H139V144A139 139 0 0 1 -139 144Z"/></clipPath>
+    @@FIGURE@@
+  </defs>
+  <rect width="100%" height="100%" fill="url(#paper)"/>
+  <rect width="100%" height="100" fill="url(#ink)"/>
+  <path fill="url(#waves)" opacity=".14" d="M0 0H235L97 100H0Z M1800 0h-255l138 100h117Z"/>
+  <path fill="#ba4b4e" d="M0 99H1800v4H0Z"/>
+  <path fill="#dfbd83" d="M0 98H1800v2H0Z"/>
+  <use xlink:href="#seal" x="70" y="49"/>
+  <text class="title" x="125" y="64">幻想郷職員名鑑</text>
+  <text class="caption" x="1750" y="57" text-anchor="end">東方Projectの非公式二次創作　／　Lobotomy Corporation 用　30人</text>
+  @@PORTRAITS@@
+</svg>

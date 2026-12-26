@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 600" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#0c1430"/><stop offset=".45" stop-color="#20386b"/><stop offset=".68" stop-color="#5478a2"/><stop offset=".82" stop-color="#d4958b"/><stop offset="1" stop-color="#354574"/>
+  </linearGradient>
+  <radialGradient id="halo"><stop stop-color="#f0be92" stop-opacity=".71"/><stop offset=".62" stop-color="#b78d92" stop-opacity=".2"/><stop offset="1" stop-color="#6b7499" stop-opacity="0"/></radialGradient>
+  <linearGradient id="moon" x2=".1" y2="1">
+   <stop stop-color="#fff2ca"/><stop offset=".6" stop-color="#ffe2a8"/><stop offset="1" stop-color="#e99679"/>
+  </linearGradient>
+  <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#849dc0"/><stop offset=".28" stop-color="#436291"/><stop offset="1" stop-color="#172145"/></linearGradient>
+  <linearGradient id="rock" x2=".04" y2="1"><stop stop-color="#586691"/><stop offset=".65" stop-color="#222e55"/><stop offset="1" stop-color="#111936"/></linearGradient>
+  <linearGradient id="trunk"><stop stop-color="#36172d"/><stop offset=".75" stop-color="#a43343"/><stop offset="1" stop-color="#f47a57"/></linearGradient>
+  <path id="spark" fill="#ffecbf" d="M0-5Q0 0 4 0Q0 0 0 5Q0 0-4 0Q0 0 0-5"/>
+  <pattern id="stars" patternUnits="userSpaceOnUse" width="237" height="187">
+   <g fill="#fff0c4">
+    <circle cx="52" cy="26" r="1"/><circle cx="162" cy="106" r=".8"/><circle cx="192" cy="83" r=".9"/>
+    <circle cx="61" cy="92" r=".75"/><circle cx="129" cy="119" r="1.3"/><circle cx="120" cy="47" r=".8"/>
+    <circle cx="181" cy="38" r=".75"/><circle cx="78" cy="164" r=".8"/><circle cx="27" cy="139" r="1.2"/>
+   </g>
+   <use xlink:href="#spark" x="93" y="81"/>
+  </pattern>
+  <path id="pine" d="M0 0l-10 26 5-2-13 19 9-3-15 23 11-3-17 24 19-6-23 27 28-7v17H6V98l28 7-23-27 19 6-17-24 11 3L9 40l9 3L5 24l5 2Z"/>
+  <g id="grove">
+    <use xlink:href="#pine" transform="translate(0 7) scale(.56)"/>
+    <use xlink:href="#pine" transform="translate(18 23) scale(.43)"/>
+    <use xlink:href="#pine" transform="translate(32 -20) scale(.78)"/>
+    <use xlink:href="#pine" transform="translate(58 14) scale(.53)"/>
+    <use xlink:href="#pine" transform="translate(80 8) scale(.62)"/>
+    <use xlink:href="#pine" transform="translate(95 34) scale(.31)"/>
+  </g>
+  <path id="petal" d="M0 0Q-11-9-3-16L0-13L3-16Q11-9 0 0"/>
+  <g id="flower">
+   <use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(72)"/><use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/><use xlink:href="#petal" transform="rotate(288)"/>
+   <circle r="2" fill="#ffdc98"/>
+   <path d="M0-7V1M-6-2L0 0 6-2M-4 6L0 0 4 6" fill="none" stroke="#ffe192" stroke-width=".9"/>
+  </g>
+  <g id="flowers">
+    <use xlink:href="#flower" fill="#9f4562" transform="translate(-10 10) rotate(24) scale(1.5)"/>
+    <use xlink:href="#flower" fill="#d86d83" transform="translate(9 -8) scale(.87)"/>
+    <use xlink:href="#flower" fill="#ed98a6" transform="translate(-8 -8) rotate(-8) scale(.6)"/>
+    <use xlink:href="#flower" fill="#fac2bd" transform="translate(15 10) rotate(55) scale(.63)"/>
+  </g>
+  <path id="wisp" d="M0 0h108q7 4 0 7H57q-6 4 0 8h147q9 4 0 9H39q-7-4 0-8h3q6-4 0-8H0q-6-4 0-8"/>
+  <pattern id="waves" width="48" height="21" patternUnits="userSpaceOnUse">
+   <path d="M0 20Q23-19 48 20M5 22Q23-14 43 22M12 22Q23-5 36 22M19 22Q24 11 29 22" fill="none" stroke="#e7ca8a" stroke-width=".75"/>
+  </pattern>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h760v600H0z"/>
+ <circle cx="380" cy="266" r="326" fill="url(#halo)"/>
+ <path fill="url(#stars)" opacity=".74" d="M0 0h760v408H0z"/>
+ <g fill="none" stroke="#f8d998">
+  <circle cx="380" cy="269" r="202" opacity=".35" stroke-dasharray="2 5"/>
+  <circle cx="380" cy="269" r="192" opacity=".5"/>
+  <circle cx="380" cy="269" r="181" opacity=".65"/>
+ </g>
+ <circle cx="380" cy="269" r="175" fill="url(#moon)"/>
+ <g fill="#ffedc0" opacity=".44">
+  <use xlink:href="#wisp" transform="translate(135 273) scale(.71 .51)"/>
+  <use xlink:href="#wisp" transform="translate(689 216) scale(-.96 .56)"/>
+  <use xlink:href="#wisp" transform="translate(625 320) scale(-.82 .4)"/>
+ </g>
+ <g fill="none" stroke="#efd49b" stroke-width="1.2" opacity=".56">
+  <path d="M79 299H227M202 265h80m214-55h80m-44 33h115M24 319h131m432 16h172"/>
+ </g>
+ <path fill="#6684ad" d="M0 366l56-18 26 6 32-17 28 15 78-26 45 18 26-4 66 52 123-63 47 17 44-13 63 39 26-15 100 34v95H0"/>
+ <path fill="#3d5788" d="M0 377l29-9 15 3 40-21 15-2 43-36 23 4 48 37 30 7 70 46 82 15 81-31 13-11 29-9 45-26 18-2 13 2 66-57 27 8 51 44 22-8v141H0Z"/>
+ <path fill="#a4b8d3" opacity=".72" d="M82 351l60-39 23 4 48 37-28-13 9 12-34-25 10 22-21-23-30 29 14-23-23 17 6-9ZM575 360l85-73 27 8 31 30-31-18 6 10-25-11-18 24 11-24-47 42 17-26Z"/>
+ <path fill="#263d66" d="M0 328l32-4 40 30 47 13 49 30 22-3 42 21 43 3 32 24 64 28 76-40 42-4 60-32 48-2 42-21 24-1 68-29 29-21v154H0Z"/>
+ <g fill="#273f66">
+  <use xlink:href="#grove" transform="translate(165 369) scale(.6)"/><use xlink:href="#grove" transform="translate(535 370) scale(.5)"/>
+  <use xlink:href="#grove" transform="translate(630 336) scale(.6)"/>
+ </g>
+ <path d="M0 445H760V600H0Z" fill="url(#lake)"/>
+ <path fill="#edb992" opacity=".7" d="M460 446H315l98 4-75 3h116l-78 6 110 2-86 6 27 5-112 5 190-3-54 4 12 3H291l73-12-95-5 73-7-62-3Z"/>
+ <path stroke="#a0b5d5" stroke-width="2" opacity=".6" d="M193 473h121m-39-19h63m-230 38h216m-23-5h108m34-37h174m-183 36h318m-109 11H502m-222 11H89"/>
+ <g fill="#15284e">
+  <path d="M0 384l114 30 70 29 83 17-50 5H0Zm760 37-100-9-83 28-95 16 278 7Z"/>
+  <use xlink:href="#grove" transform="translate(11 310) scale(1.35)"/><use xlink:href="#grove" transform="translate(129 394) scale(.76)"/>
+  <use xlink:href="#grove" transform="translate(640 341) scale(1.18)"/><use xlink:href="#grove" transform="translate(562 403) scale(.65)"/>
+ </g>
+ <!-- Shrine on the opposite bank -->
+ <g transform="translate(616 346) scale(.82)">
+  <path fill="url(#trunk)" d="M-51 13h14l-7 141h-18Zm88 0h14l11 141H44Z"/>
+  <path fill="#c54a43" d="M-81 2Q0 15 81 2L72 19Q0 26-72 19ZM-69 40H69v10H-69z"/>
+  <path fill="#381d36" d="M-69 50H69v4H-69zM-84-2Q0 10 84-2L79 6Q0 17-79 6"/>
+  <path stroke="#efad77" fill="none" d="M-84-2Q0 10 84-2M-69 40H69"/>
+  <path fill="#1a162b" stroke="#cc944f" stroke-width="2" d="M-8 14H8V43H-8z"/>
+  <path stroke="#eed19d" stroke-width="1.6" fill="none" d="M-43 62Q0 82 43 62"/>
+  <path fill="#fff6da" d="M-27 67l5 1-2 6 3 1-6 10 2-8-4-1zm25 5h5v6l3 1-4 10-1-8h-3zm25-3 5-1 2 6 2 1-1 9-3-7h-3z"/>
+  <path fill="#131934" d="M-61 127h18v30h-18zm104 0h18v30H43z"/>
+ </g>
+ <g fill="#101a39">
+  <path d="M0 407Q50 401 144 475L240 511 490 518 552 486 687 454 760 398V600H0Z"/>
+  <use xlink:href="#grove" transform="translate(2 348) scale(1.65)"/>
+  <use xlink:href="#grove" transform="translate(698 330) scale(1.42)"/>
+ </g>
+ <path fill="url(#rock)" d="M83 600l38-44 74-19 67-22 125-8 104 7 93 31 109 55Z"/>
+ <path fill="#8590ac" opacity=".6" d="M121 556l74-19 67-22 125-8 104 7 39 13-55-9-39 6-65-9-106 8-57 19z"/>
+ <path d="M168 559l65-14 131 4-55 3 102 13-79-5-92-8Zm308-15 38-9 79 16-74-10ZM297 595l99-14 143 9-90-12-69-3z" fill="#8792b9" opacity=".49"/>
+ <path fill="url(#waves)" opacity=".23" d="M0 456l223 144H0zm760 41L590 600h170z"/>
+ <!-- Blossom branches; deliberately left open at the centre for the figure. -->
+ <path fill="#100f28" d="M768 48l-72 53-66 17-58 37-46 6 51-13 25-21-52 2-48-22 51 15 65-3 60-28 53-54ZM768 74l-50 48-11 47-46 44 35-51 8-39-52 25 47-40ZM-5 524l66-43 46-46 75-30-65 33-36 40 89-14 57 3-59 2-97 23-76 57Z"/>
+ <use xlink:href="#flowers" x="702" y="91"/><use xlink:href="#flowers" x="664" y="110"/>
+ <use xlink:href="#flowers" transform="translate(626 128) scale(.75)"/><use xlink:href="#flowers" transform="translate(569 125) rotate(130) scale(.55)"/>
+ <use xlink:href="#flowers" transform="translate(720 148) scale(.8)"/><use xlink:href="#flowers" transform="translate(697 175) scale(.5)"/>
+ <use xlink:href="#flowers" transform="translate(752 118) scale(1.55)"/>
+ <use xlink:href="#flowers" transform="translate(31 499) scale(1.7)"/><use xlink:href="#flowers" x="76" y="477"/>
+ <use xlink:href="#flowers" transform="translate(110 443) scale(.72)"/><use xlink:href="#flowers" transform="translate(162 420) scale(.52)"/>
+ <use xlink:href="#flowers" transform="translate(135 473) scale(.77)"/><use xlink:href="#flowers" transform="translate(200 465) scale(.52)"/>
+ <g fill="#ffb4ba">
+  <use xlink:href="#petal" transform="translate(208 389) rotate(46) scale(.64 .86)"/>
+  <use xlink:href="#petal" transform="translate(251 458) rotate(89) scale(.42 .66)"/>
+  <use xlink:href="#petal" transform="translate(115 393) rotate(-54) scale(.4)"/>
+  <use xlink:href="#petal" transform="translate(559 250) rotate(50) scale(.6)"/>
+  <use xlink:href="#petal" transform="translate(668 266) rotate(30) scale(.55 .8)"/>
+  <use xlink:href="#petal" transform="translate(612 200) rotate(-75) scale(.7)"/>
+  <use xlink:href="#petal" transform="translate(525 506) rotate(77) scale(.5 .78)"/>
+  <use xlink:href="#petal" transform="translate(323 563) rotate(-120) scale(.5 .81)"/>
+ </g>
+</svg>
