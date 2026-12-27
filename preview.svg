@@ -62,7 +62,7 @@
   <path fill="#ba4b4e" d="M0 99H1800v4H0Z"/>
   <path fill="#dfbd83" d="M0 98H1800v2H0Z"/>
   <use xlink:href="#seal" x="70" y="49"/>
-  <text class="title" x="125" y="64">幻想郷職員名鑑</text>
+  <text class="title" x="125" y="64">超個人用幻想郷職員名鑑</text>
   <text class="caption" x="1750" y="57" text-anchor="end">東方Projectの非公式二次創作　／　Lobotomy Corporation 用　30人</text>
   <g transform="translate(180 126)">
   <circle cy="144" r="130" fill="url(#moon)"/>

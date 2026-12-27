@@ -220,6 +220,8 @@ dialog h2 {font:800 22px/1.4 var(--serif);letter-spacing:.06em;outline:none}
 }
 @media(max-width:660px) {
  :root {--dock:98px}
+ .brand h1 {font-size:3.3vw;letter-spacing:.035em}
+ .brand p span {display:none}
  .savebar .wrap {display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:5px 0 10px}
  .picktools {gap:10px}
  #selection {margin-right:auto}
@@ -233,8 +235,8 @@ dialog h2 {font:800 22px/1.4 var(--serif);letter-spacing:.06em;outline:none}
  nav .icon {width:15px}
  .brand {gap:6px}
  .brand svg {width:33px;height:33px}
- .brand h1 {font-size:18px;letter-spacing:.035em}
- .brand p {font-size:8px;letter-spacing:0;white-space:nowrap}
+ .brand h1 {font-size:clamp(16px,3.7vw,18px)}
+ .brand p {letter-spacing:0;white-space:nowrap}
  .bar {min-height:62px;gap:3px}
  .viewer {border-radius:12px}
  main.wrap {margin-top:12px;gap:18px;--gap:7px}
@@ -269,15 +271,16 @@ dialog h2 {font:800 22px/1.4 var(--serif);letter-spacing:.06em;outline:none}
 }
 @media(max-width:465px) {
  #count {display:none}
- nav .icon,.brand p span {display:none}
- .brand p {font-size:10px}
+ nav .icon,.brand svg {display:none}
  #roster button {font-size:clamp(9px,2.5vw,11px)}
  #states button {font-size:clamp(9px,2.6vw,11px)}
 }
 @media(max-width:385px) {
  #layout button {padding-inline:4px}
  #layout {font-size:11px;left:9px}
- .brand svg {display:none}
- .brand h1 {font-size:16px}
  .action {padding:0 7px}
+}
+@media(max-width:360px) {
+ nav {display:grid;gap:3px}
+ nav .action {height:26px}
 }
